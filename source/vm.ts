@@ -4,7 +4,7 @@ export const opcodes = {
 	LOAD: 1,
 	SAVE: 2,
 	ADD: 3,
-	SUBSTRACT: 4,
+	SUBTRACT: 4,
 	EQUAL: 5,
 	LESS: 6,
 	GREATER: 7,
@@ -178,12 +178,12 @@ export class VM {
 				break;
 			}
 
-			case opcodes.SUBSTRACT: {
+			case opcodes.SUBTRACT: {
 				let value: number = this.accumulator - this.memory[argument];
 				if (this.safe && value < 0) value = 0;
 
 				this.accumulator = value;
-				if (this.debug) this.log(`SUBSTRACT, ${argument}`);
+				if (this.debug) this.log(`SUBTRACT, ${argument}`);
 				break;
 			}
 

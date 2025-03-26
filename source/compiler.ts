@@ -46,7 +46,7 @@ interface NothingToken extends Token {
 
 // Basic instructions token
 interface BasicToken extends Token {
-	type: 'load' | 'save' | 'add' | 'substract';
+	type: 'load' | 'save' | 'add' | 'subtract';
 	address: number;
 }
 
@@ -232,9 +232,9 @@ export function Compile(code: string, config: Partial<Config> = {}): Uint16Array
 		}
 
 		// Save instruction
-		if (token.type === 'substract') {
+		if (token.type === 'subtract') {
 			if (token.address > 4095 || token.address < 0) throw new CompilationError(`Address "${token.address}" is out of range`, token.line);
-			binary[i] = 4096 * opcodes.SUBSTRACT + token.address;
+			binary[i] = 4096 * opcodes.SUBTRACT + token.address;
 			continue;
 		}
 
@@ -467,9 +467,9 @@ function Tokenize(lines: Line[]): Tokens {
 		}
 
 		// Substract
-		if (/^substract,\d+$/.test(content)) {
+		if (/^subtract,\d+$/.test(content)) {
 			const address: number = parseInt(args[0]);
-			tokens.push({ line, type: 'substract', address });
+			tokens.push({ line, type: 'subtract', address });
 			continue;
 		}
 

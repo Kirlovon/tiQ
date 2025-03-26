@@ -74,7 +74,7 @@ Save accumulator value to specified memory address.
 #### 3. ADD, address
 Add a number from the specified address to the accumulator.
 
-#### 4. SUBSTRACT, address
+#### 4. SUBTRACT, address
 Subtract from the accumulator the number from the specified address.
 
 #### 5. EQUAL, address
@@ -200,7 +200,7 @@ Save accumulator value to specified address.
 ### add, _address_
 Add a number from the specified address to the accumulator.
 
-### substract, _address_
+### subtract, _address_
 Subtract from the accumulator the number from the specified address.
 
 ### equal, _address_ 

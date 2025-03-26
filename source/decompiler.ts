@@ -66,7 +66,7 @@ export function Decompile(executable: Uint16Array, config?: Config): string {
         }
 
         if (opcode === 4) {
-            lines.push(`substract, ${argument}`);
+            lines.push(`subtract, ${argument}`);
             continue;
         }
 
