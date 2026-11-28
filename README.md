@@ -31,7 +31,7 @@ A simple virtual console I made for training purposes. The project consists of a
 
 The `/web` folder contains the web gui, through which you can run executable files. Also, GUI available here:
 
-#### [Try it here!](https://kirlovon.dev/tiQ/web/)
+#### [Try it here!](https://kirlovon.github.io/tiQ/web/)
 
 The console screen is rendered on Canvas element and the VM logs are printed in the DevTools console. Also, you can interact with the VM by stopping it, executing one step, or starting it up again.
 
